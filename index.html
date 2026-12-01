@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Phanindra Valavala</title>
-<meta name="description" content="Phanindra Valavala, Senior AEM Developer in New York. Enterprise web and DAM platforms on Adobe Experience Manager for financial services, education and healthcare.">
+<title>Phanindra Valavala · Senior AEM Developer, Adobe Certified</title>
+<meta name="description" content="Phanindra Valavala, Senior AEM Developer in New York and Adobe Certified Professional (Adobe Experience Manager Developer). Enterprise AEM web and DAM platforms for financial services, education and healthcare.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Phanindra Valavala","jobTitle":"Senior AEM Developer","url":"https://pvalavala.com/","address":{"@type":"PostalAddress","addressLocality":"New York","addressRegion":"NY","addressCountry":"US"},"sameAs":["https://www.linkedin.com/in/phani-prasad-v-880a50211"],"knowsAbout":["Adobe Experience Manager","AEM as a Cloud Service","Java","OSGi","Apache Sling","Generative AI","LLM integration","Retrieval-augmented generation","Prompt engineering","Adobe Sensei"],"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Adobe Certified Professional - Adobe Experience Manager Developer","credentialCategory":"Certification","recognizedBy":{"@type":"Organization","name":"Adobe"},"dateCreated":"2026-09-25","expires":"2028-09-25","url":"https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002"}}</script>
+<link rel="preload" as="image" href="nyc-bg.jpg" fetchpriority="high">
 <link rel="canonical" href="https://pvalavala.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pvalavala.com/">
-<meta property="og:title" content="Phanindra Valavala · Senior AEM Developer">
-<meta property="og:description" content="Enterprise web and DAM platforms on Adobe Experience Manager, from architecture to production.">
+<meta property="og:title" content="Phanindra Valavala · Senior AEM Developer · Adobe Certified">
+<meta property="og:description" content="Adobe Certified Professional, AEM Developer. Enterprise web and DAM platforms on Adobe Experience Manager, from architecture to production.">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0b0e13">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2c230'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='26' text-anchor='middle' fill='%2314110a'%3EPV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
   :root {
     color-scheme: dark;
@@ -573,6 +575,273 @@
     @keyframes rise { from { transform: translateY(12px); } to { transform: none; } }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  /* ================= premium pass ================= */
+  :root {
+    --r: 12px; --r-sm: 6px;
+    --hair: rgba(239,234,224,.09);
+    --edge: inset 0 1px 0 rgba(255,255,255,.045);
+    --ease-out: cubic-bezier(.16,1,.3,1);
+    --t-fast: 160ms; --t-base: 280ms; --t-slow: 520ms; --t-enter: 900ms;
+    --code-dim: #7d8794;
+  }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .page-bg, .digital-bg { inset: 0 0 auto 0; height: 100vh; height: 100lvh; }
+
+  /* type */
+  h1 { font-weight: 600; font-size: clamp(40px, 4.9vw, 64px); line-height: 1.02; letter-spacing: -.035em; }
+  .hero h1 em { font-weight: 600; }
+  h2 { font-weight: 600; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.06; letter-spacing: -.03em; }
+  h3 { letter-spacing: -.015em; }
+
+  /* numbered editorial eyebrows + ruled section heads */
+  .eyebrow, .head .eyebrow, .band .head .eyebrow, .contact-card .eyebrow {
+    font: 500 11px/1 var(--mono); letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); display: flex; align-items: center; margin: 0; max-width: none;
+  }
+  .eyebrow b { font-weight: 500; color: var(--accent); display: inline-flex; align-items: center; gap: 14px; margin-right: 14px; }
+  .eyebrow b::after { content: ""; width: 32px; height: 1px; background: rgba(242,194,48,.5); }
+  .head {
+    max-width: none; display: grid;
+    grid-template-columns: minmax(150px, 220px) minmax(0, 760px);
+    column-gap: clamp(24px, 5vw, 80px); row-gap: 14px; align-items: baseline;
+    padding-top: 22px; border-top: 1px solid var(--hair);
+    margin-bottom: clamp(40px, 5vw, 64px);
+  }
+  .head .eyebrow { grid-row: span 2; }
+  .head h2, .head p:not(.eyebrow) { grid-column: 2; }
+  .head p:not(.eyebrow) { font-size: 18px; color: var(--ink-2); max-width: 54ch; }
+  .band .head p:not(.eyebrow) { color: var(--band-muted); }
+  .contact-card p:not(.eyebrow) { color: var(--ink-2); font-size: 18px; }
+  .xp-head .head { flex: 1; }
+  @media (max-width: 760px) {
+    .head { grid-template-columns: 1fr; }
+    .head .eyebrow { grid-row: auto; }
+    .head h2, .head p:not(.eyebrow) { grid-column: auto; }
+  }
+
+  /* nav */
+  .nav { border-bottom-color: var(--hair); }
+  .mono-mark { background: transparent; border: 1px solid rgba(242,194,48,.6); color: var(--accent); border-radius: 50%; font: 600 12.5px/1 var(--display); letter-spacing: .1em; }
+  .nav ul a { transition: color var(--t-fast) ease, background-color var(--t-fast) ease, border-color var(--t-fast) ease; }
+  .nav ul a.on, .nav ul a:hover { color: var(--ink); }
+  .nav ul a:not(.cta) { position: relative; }
+  .nav ul a:not(.cta)::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: var(--accent); transform: scaleX(0); transform-origin: right; transition: transform var(--t-slow) var(--ease-out); }
+  .nav ul a:not(.cta):hover::after, .nav ul a.on::after { transform: scaleX(1); transform-origin: left; }
+  .nav ul a.cta { background: transparent; color: var(--ink); border: 1px solid rgba(239,234,224,.22); border-radius: var(--r-sm); }
+  .nav ul a.cta:hover { background: transparent; border-color: var(--accent); color: var(--accent); }
+
+  /* buttons: solid gold only on the two primary CTAs */
+  .btn { height: 52px; padding: 0 26px; border-radius: var(--r-sm); transition: background-color var(--t-fast) ease, border-color var(--t-fast) ease, color var(--t-fast) ease, transform var(--t-base) var(--ease-out); }
+  .btn.primary { box-shadow: none; }
+  .btn .arr { transition: transform var(--t-base) var(--ease-out); }
+  .btn:hover .arr { transform: translateX(4px); }
+  .btn-xp { height: 52px; padding: 0 6px 0 20px; border-radius: var(--r-sm); background: rgba(11,14,19,.45); border-color: rgba(239,234,224,.18); transition: border-color var(--t-fast) ease, transform var(--t-base) var(--ease-out); }
+  .bx-icon { width: 40px; height: 40px; border-radius: 4px; }
+  .btn-xp:hover .bx-icon svg { animation: none; transform: translateY(3px); }
+  .bx-icon svg { transition: transform var(--t-base) var(--ease-out); }
+  .btn:hover, .btn-xp:hover { transform: translateY(-1px); }
+  .btn:active, .btn-xp:active { transform: scale(.985); transition-duration: 90ms; }
+
+  /* hero */
+  .hero { background: none; border-bottom: 0; padding-bottom: calc(var(--sky-h) + 8px); }
+  .hero::before { background: linear-gradient(90deg, rgba(11,14,19,.82) 0%, rgba(11,14,19,.60) 40%, rgba(11,14,19,0) 68%); }
+  .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--sky-h) + 140px); background: linear-gradient(180deg, rgba(11,14,19,0) 0%, rgba(11,14,19,.80) 55%, rgba(11,14,19,.94) 100%); pointer-events: none; z-index: 0; }
+  .skyline { z-index: 1; }
+  .hero .wrap { z-index: 2; }
+  @media (max-width: 960px) {
+    .hero { padding-bottom: calc(var(--sky-h) + 8px); }
+    .hero::before { background: linear-gradient(180deg, rgba(11,14,19,.80) 0%, rgba(11,14,19,.62) 55%, rgba(11,14,19,.15) 100%); }
+  }
+  .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; justify-self: start; align-items: center; }
+  .status { height: 38px; background: rgba(11,14,19,.55); box-shadow: none; border-color: var(--hair); font: 500 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; padding: 0 16px 0 12px; color: var(--ink-2); }
+  .cred { display: inline-flex; align-items: center; gap: 10px; height: 38px; padding: 0 6px 0 10px; border-radius: 999px; background: rgba(11,14,19,.55); border: 1px solid rgba(242,194,48,.38); box-shadow: inset 0 1px 0 rgba(255,255,255,.05); font: 500 13px/1 var(--sans); color: var(--ink); text-decoration: none; transition: border-color var(--t-fast) ease, background-color var(--t-fast) ease; }
+  .cred .mini-seal { width: 20px; height: 20px; color: var(--accent); flex: none; }
+  .cred .sep { color: var(--accent); margin: 0 .45em; }
+  .cred-v { font: 500 10.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); padding: 7px 10px; border-radius: 999px; border: 1px solid rgba(242,194,48,.35); }
+  .cred:hover { border-color: var(--accent); background: rgba(242,194,48,.06); }
+  .cred:hover .cred-v { border-color: var(--accent); }
+  @media (max-width: 560px) { .cred { height: auto; padding: 8px 6px 8px 10px; flex-wrap: wrap; } }
+  .hero .intro { max-width: none; font: 500 11.5px/1.5 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-2); }
+  .hero .intro span { color: var(--accent); margin: 0 .7em; }
+  .hero-copy .ctas, .hero-copy .status, .hero-copy .cred { text-shadow: none; }
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, auto)); justify-content: start; gap: 0; padding-top: 0; margin-top: 8px; border-top: 1px solid rgba(239,234,224,.10); }
+  .facts > div { display: grid; gap: 8px; padding: 20px 28px 0 0; }
+  .facts > div + div { padding-left: 28px; border-left: 1px solid rgba(239,234,224,.10); }
+  .facts small { font: 500 10.5px/1.2 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
+  .facts b { font: 600 17px/1.25 var(--display); letter-spacing: -.01em; color: var(--ink); }
+  @media (max-width: 1120px) {
+    .facts { grid-template-columns: 1fr 1fr; }
+    .facts > div:nth-child(3) { grid-column: 1 / -1; padding-left: 0; border-left: 0; }
+  }
+  @media (max-width: 560px) {
+    .facts { grid-template-columns: 1fr; }
+    .facts > div + div { padding-left: 0; border-left: 0; border-top: 1px solid rgba(239,234,224,.10); padding-top: 16px; }
+    .facts > div:first-child { padding-bottom: 16px; }
+    .facts b { white-space: normal; }
+  }
+
+  /* code window: one build pass that parks on return true */
+  .ide { border-radius: var(--r); }
+  .ide pre .l { transition: background-color .24s var(--ease-out), box-shadow .24s var(--ease-out); }
+  .ide pre .l.run { background: rgba(242,194,48,.07); box-shadow: inset 2px 0 0 rgba(242,194,48,.55); }
+  .ide pre .l.parked { background: linear-gradient(90deg, rgba(242,194,48,.14), rgba(242,194,48,0) 75%); box-shadow: inset 2px 0 0 var(--accent); }
+  .ide pre .l::before { color: #5c6571; content: counter(ln); }
+  .ide-foot .ok { transition: opacity .6s var(--ease-out); }
+  .ide.compiling .ide-foot .ok { opacity: .3; }
+  @media (min-width: 961px) and (max-width: 1120px) {
+    .hero .wrap { grid-template-columns: 1fr 1fr; }
+    .ide pre { font-size: 12px; }
+  }
+  @media (max-width: 560px) {
+    .ide pre { font-size: clamp(10px, 2.8vw, 11.5px); }
+    .ide pre .l { padding-right: 12px; }
+    .ide pre .l::before { width: 28px; padding-right: 8px; }
+  }
+
+  /* organizations strip */
+  .orgs { background: rgba(16,20,26,.80); border-block: 1px solid var(--hair); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .orgs .label { font-size: 11px; letter-spacing: .22em; }
+  .orgs ul { justify-content: flex-start; gap: 14px 44px; }
+  .orgs li { font: 500 14px/1.2 var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); opacity: .85; }
+  @media (max-width: 560px) { .orgs li { font-size: 13px; } }
+
+  /* section rhythm */
+  section.block { padding-block: clamp(88px, 11vw, 152px); border-bottom: 0; }
+  section.alt, .band { background: none; border-block: 0; }
+
+  /* one surface system */
+  .tile, .career, .xp-panel, .contact-card, .xp-tab { border-radius: var(--r); border-color: var(--hair); }
+  .tile, .career, .contact-card, .xp-tab[aria-selected="true"] { box-shadow: var(--edge); }
+  .seg, .copy, .email-row, .xp-tab .logo { border-radius: var(--r-sm); }
+  .tile, .skill { transition: border-color var(--t-base) var(--ease-out), background-color var(--t-base) var(--ease-out); }
+  .tile:hover, .skill:hover { transform: none; box-shadow: var(--edge); border-color: rgba(239,234,224,.16); }
+
+  /* about: hallmark plaque */
+  .t-statement mark { background: linear-gradient(rgba(242,194,48,.7), rgba(242,194,48,.7)) 0 94% / 100% 1px no-repeat; padding: 0; color: inherit; }
+  .t-cert { position: relative; grid-column: span 2; text-decoration: none; color: var(--ink); align-content: space-between; gap: 22px; background: radial-gradient(120% 90% at 100% 0%, rgba(242,194,48,.10), transparent 60%), linear-gradient(160deg, #16140f, #0f1217 60%); border-color: rgba(242,194,48,.30); }
+  .t-cert::before { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(242,194,48,.14); border-radius: calc(var(--r) - 7px); pointer-events: none; }
+  .t-cert:hover { border-color: rgba(242,194,48,.55); }
+  .t-cert .k { color: var(--accent); letter-spacing: .2em; }
+  .cert-body { display: grid; grid-template-columns: 96px 1fr; gap: 24px; align-items: center; }
+  .seal { width: 96px; height: 96px; color: var(--accent); }
+  .t-cert .v { font: 600 23px/1.15 var(--display); letter-spacing: -.015em; color: var(--ink); }
+  .t-cert .s { font-size: 15px; color: var(--ink-2); margin-top: 6px; }
+  .cert-meta { display: flex; flex-wrap: wrap; gap: 14px 0; margin: 0; padding-top: 18px; border-top: 1px solid rgba(242,194,48,.16); }
+  .cert-meta > div { padding: 0 22px; border-left: 1px solid var(--line); }
+  .cert-meta > div:first-child { padding-left: 0; border: 0; }
+  .cert-meta dt { font: 500 10.5px/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .cert-meta dd { margin: 0; display: flex; align-items: center; gap: 7px; font: 500 13.5px/1 var(--mono); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .cert-meta dd i { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); }
+  .t-cert .verify { justify-self: start; font: 600 14px/1 var(--sans); color: var(--accent); padding-bottom: 5px; border-bottom: 1px solid rgba(242,194,48,.4); transition: border-color .2s; }
+  .t-cert:hover .verify { border-color: var(--accent); }
+  @media (max-width: 560px) {
+    .t-cert { grid-column: auto; }
+    .cert-body { grid-template-columns: 72px 1fr; gap: 16px; }
+    .seal { width: 72px; height: 72px; }
+    .cert-meta > div { padding: 0 14px; }
+  }
+  .live { animation: none !important; }
+
+  /* chips become typographic lists */
+  .inds { gap: 0; }
+  .inds span { padding: 0; border: 0; background: none; border-radius: 0; font: 500 11px/1.8 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .inds span + span::before { content: "·"; color: var(--accent); margin: 0 12px; }
+  .vers { gap: 4px 16px; }
+  .vers span { padding: 0; border: 0; background: none; font: 500 14px/1.6 var(--mono); color: var(--ink-2); }
+  .vers span.cloud { background: none; color: var(--accent); }
+  .tile .ico { width: auto; height: auto; background: none; border-radius: 0; color: var(--muted); justify-self: start; }
+  .tile .ico svg { width: 20px; height: 20px; stroke-width: 1.4; }
+
+  /* career explorer */
+  .seg.on { background: linear-gradient(180deg, rgba(242,194,48,.20), rgba(242,194,48,.08)); border-color: rgba(242,194,48,.75); color: var(--ink); box-shadow: none; }
+  .seg.now::after { content: none; }
+  .legend i { border-radius: 2px; background: rgba(242,194,48,.25); border: 1px solid rgba(242,194,48,.7); }
+  .xp-tab[aria-selected="true"] { border-color: rgba(242,194,48,.5); }
+  .xp-tab[aria-selected="true"] .logo { background: transparent; border-color: rgba(242,194,48,.6); color: var(--accent); }
+  .xp-tab .logo { font-weight: 700; }
+  .xp-panels { display: grid; }
+  .xp-panel { grid-area: 1 / 1; box-shadow: var(--shadow-lg); transition: opacity .42s var(--ease-out), transform .52s var(--ease-out), visibility 0s; }
+  .xp-panel.off { opacity: 0; transform: translateY(8px); visibility: hidden; pointer-events: none; transition: opacity .18s ease, transform .18s ease, visibility 0s .18s; }
+  .xp-panel::before { height: 1px; background: linear-gradient(90deg, var(--accent), transparent 60%); }
+  .xp-panel::after { font-weight: 700; opacity: .28; }
+  .xp-panel h3 { font-weight: 600; }
+  .pill { background: none; border: 1px solid rgba(242,194,48,.35); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; }
+  .meta { gap: 6px 0; font: 500 11.5px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .meta span { padding: 0; border: 0; background: none; border-radius: 0; font: inherit; color: inherit; gap: 0; }
+  .meta span + span::before { content: ""; width: 1px; height: 11px; background: var(--line-2); margin: 0 14px; }
+  .context { border-left: 1px solid rgba(242,194,48,.6); padding-left: 20px; }
+  .wins li { padding-left: 26px; }
+  .wins li::before { top: .8em; width: 12px; height: 1px; border-radius: 0; background: var(--accent); }
+  .wins li::after { content: none; }
+  .tech { gap: 0; }
+  .tech span { padding: 0; border: 0; background: none; border-radius: 0; font: 400 13px/2 var(--mono); color: var(--ink-2); }
+  .tech span:not(:last-child)::after { content: "/"; color: var(--line-2); margin: 0 10px; }
+  @media (max-width: 900px) { .xp-tabs { padding: 6px 6px 8px; margin: -6px -6px -2px; scroll-padding-inline: 6px; } }
+
+  /* expertise + steps: ruled plates */
+  .skills, .steps { gap: 1px; background: var(--hair); border: 1px solid var(--hair); border-radius: var(--r); overflow: hidden; }
+  .skill, .step { background: rgba(14,18,24,.92); border: 0; border-radius: 0; box-shadow: none; padding: clamp(26px, 3vw, 40px); }
+  .skill:hover { background: rgba(20,25,32,.96); border: 0; }
+  .num { font: 500 11px/1 var(--mono); letter-spacing: .2em; color: var(--accent); display: flex; align-items: center; gap: 12px; }
+  .num::after { content: ""; width: 24px; height: 1px; background: rgba(242,194,48,.45); }
+  .step .n { font: 500 11px/1 var(--mono); letter-spacing: .2em; }
+  .step:not(:last-child)::after { content: none; }
+
+  /* stats band: real numerals on hairlines */
+  .stats { gap: 0 32px; background: none; border: 0; border-radius: 0; overflow: visible; }
+  .stat { background: none; padding: 28px 0 0; border-top: 1px solid rgba(239,234,224,.14); }
+  .stat b { font: 400 clamp(56px, 6.4vw, 92px)/.9 var(--display); letter-spacing: -.05em; color: var(--ink); font-variant-numeric: lining-nums tabular-nums; }
+  .stat b sup { font: 500 .32em/1 var(--mono); color: var(--accent); top: .15em; margin-left: 4px; }
+  .stat span { font-size: 14.5px; color: var(--ink-2); max-width: 24ch; }
+  @media (max-width: 960px) { .stat { padding-bottom: 32px; } }
+
+  /* contact */
+  .contact-card::before { left: 0; right: 0; top: 0; bottom: auto; width: auto; height: 1px; background: linear-gradient(90deg, transparent, rgba(242,194,48,.7) 30%, rgba(242,194,48,.7) 70%, transparent); }
+  .contact-card::after { content: none; }
+  .contact-card { box-shadow: var(--shadow-lg), var(--edge); }
+  .roles { gap: 0; }
+  .roles span { background: none; padding: 0; border-radius: 0; color: var(--ink); font: 500 12px/1.8 var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+  .roles span + span::before { content: ""; display: inline-block; width: 1px; height: 11px; background: var(--line-2); margin: 0 14px; vertical-align: -1px; }
+  .cred-line { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); font: 500 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color var(--t-fast) ease; }
+  .cred-line svg { width: 16px; height: 16px; color: var(--accent); flex: none; }
+  .cred-line .cl-v { color: var(--accent); }
+  .cred-line:hover { color: var(--ink); }
+
+  /* footer */
+  footer { background: rgba(11,14,19,.78); border-top: 1px solid rgba(239,234,224,.08); padding-block: 36px 44px; }
+  footer .wrap { font: 500 11px/1.6 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
+  footer a { border-bottom-color: transparent; }
+
+  /* motion: hero entrance with fade */
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-copy > * { animation: rise var(--t-enter) var(--ease-out) both; }
+    .hero-copy > *:nth-child(1) { animation-delay: .10s; }
+    .hero-copy > *:nth-child(2) { animation-delay: .17s; }
+    .hero-copy > *:nth-child(3) { animation-delay: .24s; }
+    .hero-copy > *:nth-child(4) { animation-delay: .31s; }
+    .hero-copy > *:nth-child(5) { animation-delay: .38s; }
+    .hero-copy > *:nth-child(6) { animation-delay: .45s; }
+    .ide { animation: rise-ide 1.1s var(--ease-out) .35s both; }
+    .skyline { animation: sky-in 1.6s var(--ease-out) .55s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @keyframes rise-ide { from { opacity: 0; transform: translateY(28px) scale(.985); } to { opacity: 1; transform: none; } }
+    @keyframes sky-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  }
+  /* AI plate + résumé button */
+  .skill-ai { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: clamp(24px, 4vw, 56px); align-items: start; background: linear-gradient(120deg, rgba(242,194,48,.07), rgba(14,18,24,.92) 45%); }
+  .skill-ai:hover { background: linear-gradient(120deg, rgba(242,194,48,.09), rgba(20,25,32,.96) 45%); }
+  .ai-intro { display: grid; gap: 12px; align-content: start; }
+  .ai-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; }
+  .ai-list li { display: grid; gap: 6px; padding-top: 14px; border-top: 1px solid var(--hair); }
+  .ai-list b { font: 600 15.5px/1.3 var(--display); color: var(--ink); letter-spacing: -.01em; }
+  .ai-list span { font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+  @media (max-width: 960px) { .skill-ai { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .ai-list { grid-template-columns: 1fr; } }
+  .btn.ghost { background: transparent; border: 1px solid rgba(239,234,224,.22); color: var(--ink); }
+  .btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
 </style>
 
 </head>
@@ -596,8 +865,15 @@
   <canvas class="skyline" id="skyline" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="hero-copy">
-      <span class="status"><span class="dot" aria-hidden="true"></span>Open to Senior AEM Developer &amp; Architect roles</span>
-      <p class="intro">Hi, I'm <b>Phanindra Valavala</b>, a Senior AEM Developer in New York.</p>
+      <div class="hero-badges">
+        <span class="status"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
+        <a class="cred" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener" aria-label="Adobe Certified Professional, Adobe Experience Manager Developer. Active. Verify on Adobe, opens in a new tab">
+          <svg class="mini-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width=".9"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray=".5 1.6"/><path d="M8.2 12.3l2.5 2.5 5.1-5.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Adobe Certified Professional<span class="sep">·</span>AEM Developer</span>
+          <span class="cred-v">Verify ↗</span>
+        </a>
+      </div>
+      <p class="intro">Phanindra Valavala<span>·</span>Senior AEM Developer<span>·</span>New York</p>
       <h1>I build enterprise web platforms on <em>Adobe Experience Manager.</em></h1>
       <p class="lede">From architecture and custom components to production deployment on AEM as a Cloud Service and AEM 6.1 – 6.5, for organizations in financial services, education, and healthcare.</p>
       <div class="ctas">
@@ -605,13 +881,13 @@
         <a class="btn-xp" href="#experience">
           <span class="bx-text"><b>View experience</b><small>4 roles · 2013 – now</small></span>
           <span class="bx-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
-          <span class="bx-bar" aria-hidden="true"><i style="left:1.19%;width:17.26%"></i><i style="left:30.95%;width:10.12%"></i><i style="left:41.07%;width:22.62%"></i><i class="now" style="left:63.69%;width:34.52%"></i></span>
+          <span class="bx-bar" id="bx-bar" aria-hidden="true"><i style="left:1.19%;width:17.26%"></i><i style="left:30.95%;width:10.12%"></i><i style="left:41.07%;width:22.62%"></i><i class="now" style="left:63.69%;width:34.52%"></i></span>
         </a>
       </div>
       <div class="facts">
-        <div><b>10+ years</b><span>Adobe Experience Manager</span></div>
-        <div><b>Adobe Certified</b><span>AEM Sites Developer</span></div>
-        <div><b>AEM as a Cloud Service</b><span>and AEM 6.1 – 6.5</span></div>
+        <div><small>Experience</small><b>10+ years on AEM</b></div>
+        <div><small>Platforms</small><b>Cloud Service &amp; AEM 6.1–6.5</b></div>
+        <div><small>Based in</small><b>New York, NY</b></div>
       </div>
     </div>
 
@@ -621,7 +897,7 @@
         <span class="file">core/models/Engineer.java</span>
         <span>Java</span>
       </div>
-<pre id="code"><span class="l"><span class="a">@Model</span>(adaptables = Resource.<span class="k">class</span>)</span>
+<pre id="code" tabindex="0" aria-label="Engineer.java source"><span class="l"><span class="a">@Model</span>(adaptables = Resource.<span class="k">class</span>)</span>
 <span class="l"><span class="k">public class</span> Engineer {</span>
 <span class="l"></span>
 <span class="l">  <span class="a">@ValueMapValue</span></span>
@@ -632,7 +908,8 @@
 <span class="l"></span>
 <span class="l">  <span class="k">private</span> String[] stack = {</span>
 <span class="l">    <span class="s">"AEMaaCS"</span>, <span class="s">"AEM 6.x"</span>, <span class="s">"Sling"</span>,</span>
-<span class="l">    <span class="s">"OSGi"</span>, <span class="s">"HTL"</span>, <span class="s">"Java"</span>, <span class="s">"React"</span></span>
+<span class="l">    <span class="s">"OSGi"</span>, <span class="s">"HTL"</span>, <span class="s">"Java"</span>, <span class="s">"React"</span>,</span>
+<span class="l">    <span class="s">"GenAI"</span>, <span class="s">"LLMs"</span>, <span class="s">"RAG"</span></span>
 <span class="l">  };</span>
 <span class="l"></span>
 <span class="l">  <span class="k">public boolean</span> isOpenToWork() {</span>
@@ -660,7 +937,7 @@
   <section class="block" id="about">
     <div class="wrap">
       <div class="head">
-        <p class="eyebrow">About</p>
+        <p class="eyebrow"><b>01</b>About</p>
         <h2>Developer, architect, and mentor.</h2>
       </div>
       <div class="bento">
@@ -668,29 +945,32 @@
           <span class="k">In one line</span>
           <p class="big">I take AEM implementations <mark>end to end</mark>: requirements, architecture, build, and <mark>production</mark>.</p>
           <p class="sub">I build the components, templates, workflows and DAM structures that let content teams move fast. Underneath is the Java and Spring foundation I started my career with, so the backend stays clean and the upgrades stay cheap.</p>
-          <div class="inds" aria-label="Industries"><span>Financial services</span><span>Education</span><span>Healthcare</span><span>Pharma</span></div>
+          <div class="inds" role="group" aria-label="Industries"><span>Financial services</span><span>Education</span><span>Healthcare</span><span>Pharma</span></div>
         </div>
+
+        <a class="tile t-cert" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener">
+          <span class="k">Verified credential</span>
+          <div class="cert-body">
+            <svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width=".8"/><circle cx="50" cy="50" r="44.5" fill="none" stroke="currentColor" stroke-width=".5" stroke-dasharray=".6 2.4" opacity=".7"/><path id="cert-ring" d="M50 14a36 36 0 1 1 0 72a36 36 0 1 1 0-72" fill="none"/><text font-family="IBM Plex Mono,monospace" font-size="6.4" font-weight="500" fill="currentColor"><textPath href="#cert-ring" textLength="224" lengthAdjust="spacing">ADOBE CERTIFIED · AEM DEVELOPER · </textPath></text><circle cx="50" cy="50" r="27" fill="none" stroke="currentColor" stroke-width=".8"/><path d="M39 50.5l7.5 7.5L62 42.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="v">Adobe Certified Professional</div><div class="s">Adobe Experience Manager Developer</div></div>
+          </div>
+          <dl class="cert-meta">
+            <div><dt>Status</dt><dd><i aria-hidden="true"></i><span data-cert-status>Active</span></dd></div>
+            <div><dt>Issued</dt><dd><time datetime="2026-09-25">25 Sep 2026</time></dd></div>
+            <div><dt>Valid through</dt><dd><time datetime="2028-09-25">25 Sep 2028</time></dd></div>
+            <div><dt>Issuer</dt><dd>Adobe</dd></div>
+          </dl>
+          <span class="verify">Verify on Adobe <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></span>
+        </a>
 
         <div class="tile t-now">
           <span class="k"><span class="live" aria-hidden="true"></span>Now</span>
           <div><div class="v">Senior AEM Developer</div><div class="s">at PNC, since December 2021</div></div>
         </div>
 
-        <div class="tile t-cert">
-          <span class="k">Certified</span>
-          <div><div class="v">Adobe Certified Professional</div><div class="s">AEM Sites Developer</div></div>
-          <span class="seal2" aria-hidden="true">AEM</span>
-        </div>
-
-        <div class="tile t-city">
-          <span class="pin" aria-hidden="true"></span>
-          <span class="k">Based in</span>
-          <div><div class="v">New York, NY</div><div class="s">Open to remote or on-site</div></div>
-        </div>
-
         <div class="tile t-plat">
           <span class="k">Platforms</span>
-          <div class="vers" aria-label="AEM versions: 6.1 to 6.5 and AEM as a Cloud Service"><span>6.1</span><span>6.2</span><span>6.3</span><span>6.4</span><span>6.5</span><span class="cloud">Cloud Service</span></div>
+          <div class="vers" role="group" aria-label="AEM versions: 6.1 to 6.5 and AEM as a Cloud Service"><span>6.1</span><span>6.2</span><span>6.3</span><span>6.4</span><span>6.5</span><span class="cloud">Cloud Service</span></div>
         </div>
 
         <div class="tile t-role">
@@ -724,20 +1004,20 @@
     <div class="wrap">
       <div class="xp-head">
         <div class="head">
-          <p class="eyebrow">Experience</p>
+          <p class="eyebrow"><b>02</b>Experience</p>
           <h2>10+ years building on AEM.</h2>
           <p>Four organizations across four industries, drawn to scale since 2013. Pick a role to see the details.</p>
         </div>
         <div class="legend" aria-hidden="true"><span><i></i>Role</span><span class="edu"><i></i>Education</span></div>
       </div>
 
-      <div class="career" aria-label="Career timeline, 2013 to today">
+      <div class="career" role="group" aria-label="Career timeline, 2013 to today">
         <div class="lanes">
-          <div class="lane"><button type="button" class="seg" data-target="t-glenmark" aria-label="Glenmark Pharmaceuticals, Mar 2013 – Jul 2015" style="left:1.19%;width:calc(17.26% - 3px)"><span>Glenmark</span></button><button type="button" class="seg" data-target="t-baycare" aria-label="BayCare Health System, May 2017 – Sep 2018" style="left:30.95%;width:calc(10.12% - 3px)"><span>BayCare</span></button><button type="button" class="seg" data-target="t-lacoe" aria-label="Los Angeles County Office of Education, Oct 2018 – Dec 2021" style="left:41.07%;width:calc(22.62% - 3px)"><span>LA County</span></button><button type="button" class="seg now" data-target="t-pnc" aria-label="PNC, Dec 2021 – Present" style="left:63.69%;width:calc(34.52% - 3px)"><span>PNC</span><small>2021 – now</small></button></div>
-          <div class="lane edu"><div class="seg edu" style="left:18.45%;width:calc(15.48% - 3px)" title="MS, Computer Science, Metropolitan College of New York">MS in CS</div></div>
-          <div class="today" style="left:98.21%"><span>Today</span></div>
+          <div class="lane"><button type="button" class="seg" data-target="t-glenmark" data-from="2013-03" data-to="2015-07" aria-label="Glenmark Pharmaceuticals, Mar 2013 – Jul 2015" style="left:1.19%;width:calc(17.26% - 3px)"><span>Glenmark</span></button><button type="button" class="seg" data-target="t-baycare" data-from="2017-05" data-to="2018-09" aria-label="BayCare Health System, May 2017 – Sep 2018" style="left:30.95%;width:calc(10.12% - 3px)"><span>BayCare</span></button><button type="button" class="seg" data-target="t-lacoe" data-from="2018-10" data-to="2021-11" aria-label="Los Angeles County Office of Education, Oct 2018 – Dec 2021" style="left:41.07%;width:calc(22.62% - 3px)"><span>LA County</span></button><button type="button" class="seg now" data-target="t-pnc" data-from="2021-12" data-to="now" aria-label="PNC, Dec 2021 – Present" style="left:63.69%;width:calc(34.52% - 3px)"><span>PNC</span><small>2021 – now</small></button></div>
+          <div class="lane edu"><div class="seg edu" data-from="2015-08" data-to="2017-09" style="left:18.45%;width:calc(15.48% - 3px)" title="MS, Computer Science, Metropolitan College of New York">MS in CS</div></div>
+          <div class="today" id="today" style="left:98.21%"><span>Today</span></div>
         </div>
-        <div class="axis" aria-hidden="true"><span style="left:0.00%">2013</span><span style="left:7.14%">2014</span><span style="left:14.29%">2015</span><span style="left:21.43%">2016</span><span style="left:28.57%">2017</span><span style="left:35.71%">2018</span><span style="left:42.86%">2019</span><span style="left:50.00%">2020</span><span style="left:57.14%">2021</span><span style="left:64.29%">2022</span><span style="left:71.43%">2023</span><span style="left:78.57%">2024</span><span style="left:85.71%">2025</span><span style="left:92.86%">2026</span></div>
+        <div class="axis" id="axis" aria-hidden="true"><span style="left:0.00%">2013</span><span style="left:7.14%">2014</span><span style="left:14.29%">2015</span><span style="left:21.43%">2016</span><span style="left:28.57%">2017</span><span style="left:35.71%">2018</span><span style="left:42.86%">2019</span><span style="left:50.00%">2020</span><span style="left:57.14%">2021</span><span style="left:64.29%">2022</span><span style="left:71.43%">2023</span><span style="left:78.57%">2024</span><span style="left:85.71%">2025</span><span style="left:92.86%">2026</span></div>
       </div>
 
       <div class="xp">
@@ -777,43 +1057,43 @@
             <div><div class="xp-company">PNC</div><h3>Senior AEM Developer</h3></div>
             <span class="pill">Current role</span>
           </div>
-          <div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Dec 2021 – Present</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 yrs 10 mos</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Pittsburgh, PA</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></svg>Financial services</span></div>
+          <div class="meta"><span>Dec 2021 – Present</span><span data-dur="pnc">4 yrs 10 mos</span><span>Pittsburgh, PA</span><span>Financial services</span></div>
           <p class="context">Regulated content, strict corporate standards, and editorial teams who need the platform to just work.</p>
           <div class="xp-body">
             <div><h4>Highlights</h4><ul class="wins"><li>Build custom components and forms for PNC's internet and intranet sites</li><li>Migrated components to touch UI dialogs, with scripts that keep Classic UI backward compatible</li><li>Develop Sling servlets, OSGi services and enhancements for components and templates</li><li>Spring services and a Hibernate DAO layer for business data</li><li>Mockito unit tests, and automated Maven and Jenkins builds and deploys</li></ul></div>
             <div><h4>Stack</h4><div class="tech"><span>AEM</span><span>HTL</span><span>Sling</span><span>OSGi</span><span>React</span><span>SASS</span><span>Spring</span><span>Hibernate</span><span>Mockito</span><span>Jenkins</span></div></div>
           </div>
         </article>
-        <article class="xp-panel" role="tabpanel" id="p-lacoe" aria-labelledby="t-lacoe" data-mark="2018" tabindex="0">
+        <article class="xp-panel off" role="tabpanel" id="p-lacoe" aria-labelledby="t-lacoe" data-mark="2018" tabindex="0">
           <div class="xp-top">
             <div><div class="xp-company">Los Angeles County Office of Education</div><h3>Senior AEM Developer</h3></div>
             
           </div>
-          <div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Oct 2018 – Dec 2021</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 yrs 3 mos</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Downey, CA</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></svg>Education</span></div>
+          <div class="meta"><span>Oct 2018 – Dec 2021</span><span>3 yrs 3 mos</span><span>Downey, CA</span><span>Education</span></div>
           <p class="context">Many departments, one platform. Getting the structure right meant listening before building.</p>
           <div class="xp-body">
             <div><h4>Highlights</h4><ul class="wins"><li>Owned complete AEM implementations, from requirements to production</li><li>Designed DAM folder hierarchies and metadata schemas for higher-education content</li><li>Worked with stakeholders across departments to align DAM capabilities with institutional goals</li><li>Author, Publish and Dispatcher administration, including Apache Dispatcher configuration</li><li>Templates, custom components, workflow models, blueprints and SPA work</li><li>Built capability around Adobe Analytics, Adobe Target and Adobe Campaign</li></ul></div>
             <div><h4>Stack</h4><div class="tech"><span>AEM Assets</span><span>Dispatcher</span><span>OSGi</span><span>Felix</span><span>JCR</span><span>SPA</span><span>Adobe Analytics</span><span>Adobe Target</span></div></div>
           </div>
         </article>
-        <article class="xp-panel" role="tabpanel" id="p-baycare" aria-labelledby="t-baycare" data-mark="2017" tabindex="0">
+        <article class="xp-panel off" role="tabpanel" id="p-baycare" aria-labelledby="t-baycare" data-mark="2017" tabindex="0">
           <div class="xp-top">
             <div><div class="xp-company">BayCare Health System</div><h3>AEM Developer</h3></div>
             
           </div>
-          <div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>May 2017 – Sep 2018</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 yr 5 mos</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Clearwater, FL</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></svg>Healthcare</span></div>
+          <div class="meta"><span>May 2017 – Sep 2018</span><span>1 yr 5 mos</span><span>Clearwater, FL</span><span>Healthcare</span></div>
           <p class="context">Patient-facing content across many sites, where uptime and consistency matter.</p>
           <div class="xp-body">
             <div><h4>Highlights</h4><ul class="wins"><li>Created and maintained AEM 6.1 and 6.2 content management systems</li><li>Templates and components built with Sightly (HTL) and Sling Models</li><li>Designed cloud-based deployment models: private, community and public</li><li>Custom AEM workflows and OSGi services, and a Multi-Site Management strategy</li><li>Configured Author and Publish, replication agents and Dispatcher caching</li></ul></div>
             <div><h4>Stack</h4><div class="tech"><span>AEM 6.1 / 6.2</span><span>Sightly</span><span>Sling Models</span><span>MSM</span><span>MongoDB</span><span>JUnit</span><span>Jasmine</span></div></div>
           </div>
         </article>
-        <article class="xp-panel" role="tabpanel" id="p-glenmark" aria-labelledby="t-glenmark" data-mark="2013" tabindex="0">
+        <article class="xp-panel off" role="tabpanel" id="p-glenmark" aria-labelledby="t-glenmark" data-mark="2013" tabindex="0">
           <div class="xp-top">
             <div><div class="xp-company">Glenmark Pharmaceuticals</div><h3>Java Developer</h3></div>
             
           </div>
-          <div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Mar 2013 – Jul 2015</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2 yrs 5 mos</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Mumbai, India</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></svg>Pharma</span></div>
+          <div class="meta"><span>Mar 2013 – Jul 2015</span><span>2 yrs 5 mos</span><span>Mumbai, India</span><span>Pharma</span></div>
           <p class="context">The backend foundation that still shapes every AEM service I write.</p>
           <div class="xp-body">
             <div><h4>Highlights</h4><ul class="wins"><li>Spring MVC controllers delegating requests to the backend tier</li><li>RESTful web services producing JSON responses</li><li>Hibernate ORM persistence and DAO layer on Oracle</li><li>SQL and PL/SQL stored procedures and functions</li><li>WebSphere configuration, and Linux deployments to test and production</li></ul></div>
@@ -828,39 +1108,53 @@
   <section class="block" id="expertise">
     <div class="wrap">
       <div class="head">
-        <p class="eyebrow">Expertise</p>
+        <p class="eyebrow"><b>03</b>Expertise</p>
         <h2>The full AEM stack, front to back.</h2>
+        <p>From components to platform operations, with generative AI built into how I deliver.</p>
       </div>
       <div class="skills">
         <div class="skill">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+          <span class="num">01</span>
           <h3>Component development</h3>
           <p>Custom components and editable templates on Core Components, Sling Models and HTL, with touch UI dialogs authors find easy.</p>
         </div>
         <div class="skill">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></span>
+          <span class="num">02</span>
           <h3>Backend &amp; integration</h3>
           <p>OSGi services, Sling servlets and bundles connecting AEM to Spring apps and web services, with Java, Hibernate and REST.</p>
         </div>
         <div class="skill">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
+          <span class="num">03</span>
           <h3>DAM &amp; content architecture</h3>
           <p>Asset folder hierarchies, metadata schemas, workflow models and Multi-Site Management blueprints that stay findable for years.</p>
         </div>
         <div class="skill">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+          <span class="num">04</span>
           <h3>Front end &amp; SPA</h3>
           <p>Responsive, accessible interfaces in React, JavaScript, SASS and HTML5, including SPA Editor work.</p>
         </div>
         <div class="skill">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <span class="num">05</span>
           <h3>Delivery &amp; platform ops</h3>
           <p>AEM as a Cloud Service and AEM 6.x environments: Author, Publish and Dispatcher setup, replication and caching, with Maven, Git and Jenkins pipelines.</p>
         </div>
         <div class="skill">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
+          <span class="num">06</span>
           <h3>Adobe Experience Cloud</h3>
           <p>Working experience with Adobe Analytics, Adobe Target and Adobe Campaign, including campaign content and segmentation.</p>
+        </div>
+        <div class="skill skill-ai">
+          <div class="ai-intro">
+            <span class="num">07</span>
+            <h3>AI-augmented AEM delivery</h3>
+            <p>Bringing generative AI into enterprise content platforms, and into the way I build them.</p>
+          </div>
+          <ul class="ai-list">
+            <li><b>AI coding assistants</b><span>Tools such as GitHub Copilot, Claude and ChatGPT to write, review and test AEM and Java code faster.</span></li>
+            <li><b>Adobe AI in AEM</b><span>Adobe Sensei smart tags and Smart Crop in AEM Assets, plus Adobe's generative features such as Generate Variations, GenStudio and Firefly.</span></li>
+            <li><b>LLM integration</b><span>Calling OpenAI, Claude and Azure OpenAI APIs from AEM and Java services for content generation, summaries and chat experiences.</span></li>
+            <li><b>Prompt engineering &amp; RAG</b><span>Prompt design and retrieval-augmented generation over site and DAM content, using embeddings and vector search.</span></li>
+          </ul>
         </div>
       </div>
     </div>
@@ -869,22 +1163,22 @@
   <section class="block alt" id="approach">
     <div class="wrap">
       <div class="head">
-        <p class="eyebrow">How I work</p>
+        <p class="eyebrow"><b>04</b>How I work</p>
         <h2>Model. Build. Ship.</h2>
       </div>
       <div class="steps">
         <div class="step">
-          <span class="n">STEP 01</span>
+          <span class="n">01 / 03</span>
           <h3>Model</h3>
           <p>Sit with stakeholders and authors. Map the content, DAM structure, templates and integrations before any code gets written.</p>
         </div>
         <div class="step">
-          <span class="n">STEP 02</span>
+          <span class="n">02 / 03</span>
           <h3>Build</h3>
           <p>Components, Sling Models, OSGi services and workflows, reviewed and unit tested. Reuse Core Components first, then extend.</p>
         </div>
         <div class="step">
-          <span class="n">STEP 03</span>
+          <span class="n">03 / 03</span>
           <h3>Ship</h3>
           <p>Automated builds through Maven and Jenkins, tuned Dispatcher caching, and support for editorial teams after launch.</p>
         </div>
@@ -895,14 +1189,14 @@
   <section class="band" id="impact">
     <div class="wrap">
       <div class="head">
-        <p class="eyebrow">At a glance</p>
+        <p class="eyebrow"><b>05</b>At a glance</p>
         <h2>A track record across the platform.</h2>
       </div>
       <div class="stats">
-        <div class="stat"><b>10<sup>+</sup></b><span>Years building on Adobe Experience Manager</span></div>
-        <div class="stat"><b>4</b><span>Industries: finance, education, healthcare and pharma</span></div>
-        <div class="stat"><b>Cloud</b><span>AEM as a Cloud Service, plus AEM 6.1 through 6.5</span></div>
-        <div class="stat"><b>E2E</b><span>Full AEM implementations owned, from requirements to production</span></div>
+        <div class="stat"><b>10<sup>+</sup></b><span>Years on Adobe Experience Manager</span></div>
+        <div class="stat"><b>6</b><span>AEM versions: 6.1 through 6.5 and Cloud Service</span></div>
+        <div class="stat"><b>4</b><span>Industries: financial services, education, healthcare and pharma</span></div>
+        <div class="stat"><b>2028</b><span>Adobe certification verified and active through September 2028</span></div>
       </div>
     </div>
   </section>
@@ -911,24 +1205,29 @@
     <div class="wrap">
       <div class="contact-card">
         <div class="cc-copy">
-          <p class="eyebrow">Contact</p>
+          <p class="eyebrow"><b>06</b>Contact</p>
           <h2>Let's build something that lasts.</h2>
           <p>I'm open to senior AEM development, AEM lead and architect roles, remote or on-site. I'm happy to talk about roles, projects or AEM platform challenges.</p>
-          <div class="roles" aria-label="Target roles"><span>Senior AEM Developer</span><span>AEM Lead</span><span>AEM Architect</span></div>
+          <div class="roles" role="group" aria-label="Target roles"><span>Senior AEM Developer</span><span>AEM Lead</span><span>AEM Architect</span></div>
         </div>
         <div class="reach">
           <a class="btn primary" href="https://www.linkedin.com/in/phani-prasad-v-880a50211" target="_blank" rel="noopener">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>
             Connect on LinkedIn
           </a>
+          <a class="btn ghost" href="mailto:phaniba35@gmail.com?subject=R%C3%A9sum%C3%A9%20request&amp;body=Hi%20Phanindra%2C%0A%0AI%27d%20like%20your%20r%C3%A9sum%C3%A9%20for%20this%20role%3A%20">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+            Request my résumé
+          </a>
           <div class="email-row">
             <a class="email-link" href="mailto:phaniba35@gmail.com" title="Send an email">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
               <code id="email">phaniba35@gmail.com</code>
             </a>
-            <button type="button" class="copy" id="copy">Copy email</button>
+            <button type="button" class="copy" id="copy" aria-live="polite">Copy email</button>
           </div>
-          <span class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>New York, New York · US</span>
+          <span class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>New York, NY · Open to remote or on-site</span>
+          <a class="cred-line" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10" stroke-width="1.2"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Adobe Certified Professional · AEM Developer<span class="cl-v">Verify ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
         </div>
       </div>
     </div>
@@ -937,7 +1236,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Phanindra Valavala</span>
+    <span>© <span id="year">2026</span> Phanindra Valavala</span>
     <span>Senior AEM Developer · New York</span>
     <span>Background photo: <a href="https://unsplash.com/photos/fPaCAQKkRqY" target="_blank" rel="noopener">Jonathan Roger on Unsplash</a></span>
   </div>
@@ -956,11 +1255,11 @@
     const ctx = c.getContext('2d');
     const CELL = 26, GOLD = a => `rgba(242,194,48,${a})`;
     const DIRS = [[1, 0], [1, 1], [0, 1], [-1, 1], [-1, 0], [-1, -1], [0, -1], [1, -1]];
-    let W = 0, H = 0, dpr, stat, traces = [], pulses = [], flashes = [], mx = -9999, my = -9999, last = 0;
+    let W = 0, H = 0, dpr, stat, traces = [], pulses = [], flashes = [], last = 0;
 
     function build() {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      W = innerWidth; H = innerHeight;
+      dpr = 1;
+      W = c.clientWidth || innerWidth; H = c.clientHeight || innerHeight;
       c.width = Math.round(W * dpr); c.height = Math.round(H * dpr);
       stat = document.createElement('canvas'); stat.width = c.width; stat.height = c.height;
       const g = stat.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -990,22 +1289,23 @@
         for (let k = 1; k < pts.length; k++) acc.push(acc[k - 1] + Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]));
         traces.push({ pts, acc, len: acc[acc.length - 1] });
       }
-      g.strokeStyle = 'rgba(239,234,224,.075)'; g.lineWidth = 1;
+      g.strokeStyle = 'rgba(239,234,224,.06)'; g.lineWidth = 1;
       traces.forEach(t => { g.beginPath(); t.pts.forEach(([x, y], k) => k ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); });
       traces.forEach(t => {
         const [sx, sy] = t.pts[0], [ex, ey] = t.pts[t.pts.length - 1];
         g.fillStyle = 'rgba(239,234,224,.15)'; g.beginPath(); g.arc(sx, sy, 1.6, 0, 6.29); g.fill();
-        g.strokeStyle = GOLD(.24); g.beginPath(); g.arc(ex, ey, 2.8, 0, 6.29); g.stroke();
+        g.strokeStyle = GOLD(.18); g.beginPath(); g.arc(ex, ey, 2.8, 0, 6.29); g.stroke();
       });
 
-      const n = Math.min(22, Math.max(6, Math.round(traces.length / 4)));
+      c.style.background = 'url(' + stat.toDataURL() + ') 0 0 / 100% 100% no-repeat';
+      const n = Math.min(12, Math.max(4, Math.round(traces.length / 7)));
       pulses = Array.from({ length: n }, () => spawn(true));
       flashes = [];
       draw(performance.now());
     }
     function spawn(initial) {
       const t = traces[Math.floor(Math.random() * traces.length)];
-      return { t, d: initial ? Math.random() * t.len : 0, v: 45 + Math.random() * 55, wait: initial ? 0 : Math.random() * 1500 };
+      return { t, d: initial ? Math.random() * t.len : 0, v: 24 + Math.random() * 26, wait: initial ? 0 : 1500 + Math.random() * 3500 };
     }
     function at(t, d) {
       let k = 1; while (k < t.acc.length - 1 && t.acc[k] < d) k++;
@@ -1015,13 +1315,7 @@
     function draw(now, dt = 0) {
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.clearRect(0, 0, c.width, c.height);
-      ctx.drawImage(stat, 0, 0);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      if (mx > -999) {
-        const gr = ctx.createRadialGradient(mx, my, 0, mx, my, 280);
-        gr.addColorStop(0, GOLD(.05)); gr.addColorStop(1, GOLD(0));
-        ctx.fillStyle = gr; ctx.fillRect(mx - 280, my - 280, 560, 560);
-      }
       if (reduce) return;
       pulses.forEach((p, i) => {
         if (p.wait > 0) { p.wait -= dt; return; }
@@ -1034,26 +1328,24 @@
         for (let k = 6; k >= 0; k--) {
           const d = p.d - k * 5; if (d < 0) continue;
           const [x, y] = at(p.t, d);
-          ctx.fillStyle = GOLD(k ? .38 * (1 - k / 7) : .9);
+          ctx.fillStyle = GOLD(k ? .3 * (1 - k / 7) : .72);
           ctx.beginPath(); ctx.arc(x, y, k ? 1.2 : 1.8, 0, 6.29); ctx.fill();
         }
       });
       flashes = flashes.filter(f => (f.life -= dt / 700) > 0);
       flashes.forEach(f => {
         const gr = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, 14);
-        gr.addColorStop(0, GOLD(.45 * f.life)); gr.addColorStop(1, GOLD(0));
+        gr.addColorStop(0, GOLD(.28 * f.life)); gr.addColorStop(1, GOLD(0));
         ctx.fillStyle = gr; ctx.fillRect(f.x - 14, f.y - 14, 28, 28);
       });
     }
     build();
     function loop(now) { const dt = now - last; if (dt > 33) { draw(now, Math.min(dt, 100)); last = now; } requestAnimationFrame(loop); }
     if (!reduce) requestAnimationFrame(t => { last = t; loop(t); });
-    addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; if (reduce) draw(0); }, { passive: true });
-    document.addEventListener('pointerleave', () => { mx = my = -9999; });
     let rt;
     addEventListener('resize', () => {
       clearTimeout(rt);
-      rt = setTimeout(() => { if (innerWidth !== W || Math.abs(innerHeight - H) > 120) build(); }, 200);
+      rt = setTimeout(() => { if (c.clientWidth !== W || c.clientHeight !== H) build(); }, 200);
     });
   })();
 
@@ -1210,20 +1502,19 @@
       });
     }
 
-    const beacons = [[330, G - 271, 0], [985, G - 273, 700], [1075, G - 254, 1300]];
+    const beacons = [[330, G - 271, 0], [985, G - 273, 1200], [1075, G - 254, 2400]];
     function overlay(t) {
       ctx.setTransform(s * dpr, 0, 0, s * dpr, ox * dpr, 0);
-      for (const w of wins) { ctx.fillStyle = GOLD(w.a * (.2 + .8 * (.5 + .5 * Math.sin(t / 1000 * w.sp + w.ph)))); ctx.fillRect(w.x, w.y, 2, 3); }
-      const fl = .78 + .22 * Math.sin(t / 170) * Math.sin(t / 430);
+      for (const w of wins) { ctx.fillStyle = GOLD(w.a * (.35 + .65 * (.5 + .5 * Math.sin(t / 2600 * w.sp + w.ph)))); ctx.fillRect(w.x, w.y, 2, 3); }
+      const fl = .88 + .12 * Math.sin(t / 900) * Math.sin(t / 2300);
       const gr = ctx.createRadialGradient(104, G - 174, 0, 104, G - 174, 20); gr.addColorStop(0, GOLD(.5 * fl)); gr.addColorStop(1, GOLD(0));
       ctx.fillStyle = gr; ctx.fillRect(84, G - 194, 40, 40);
       ctx.fillStyle = `rgba(255,214,102,${fl})`; ctx.beginPath(); ctx.ellipse(104, G - 173.5, 2.4, 4.2, 0, 0, 6.29); ctx.fill();
-      beacons.forEach(([x, y, ph]) => { ctx.fillStyle = `rgba(255,86,76,${((t + ph) % 1800) < 900 ? .95 : .15})`; ctx.beginPath(); ctx.arc(x, y, 1.6, 0, 6.29); ctx.fill(); });
+      beacons.forEach(([x, y, ph]) => { ctx.fillStyle = `rgba(255,96,80,${.12 + .78 * Math.pow(Math.max(0, Math.sin((t + ph) / 3600 * 6.283)), 10)})`; ctx.beginPath(); ctx.arc(x, y, 1.6, 0, 6.29); ctx.fill(); });
     }
     function frame(t) {
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.clearRect(0, 0, c.width, c.height);
-      ctx.drawImage(stat, 0, 0);
       overlay(t);
     }
     function build() {
@@ -1238,26 +1529,69 @@
       const g = stat.getContext('2d');
       g.setTransform(s * dpr, 0, 0, s * dpr, ox * dpr, 0);
       scene(g);
+      c.style.background = 'url(' + stat.toDataURL() + ') 0 0 / 100% 100% no-repeat';
       frame(performance.now());
     }
     build();
     let visible = true, last = 0, rt;
-    if ('IntersectionObserver' in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(c);
-    function loop(t) { if (visible && t - last > 50) { frame(t); last = t; } requestAnimationFrame(loop); }
+    function loop(t) { if (!visible) return; if (t - last > 50) { frame(t); last = t; } requestAnimationFrame(loop); }
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { const was = visible; visible = es[0].isIntersecting; if (visible && !was && !reduce) requestAnimationFrame(loop); }).observe(c);
     if (!reduce) requestAnimationFrame(loop);
-    addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(build, 150); });
+    addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (c.clientWidth !== W || c.clientHeight !== H) build(); }, 150); });
   })();
 
-  // Code card: a gentle highlight steps through the lines
+  // Code card: one build pass that lands on isOpenToWork() return true
   (function () {
-    if (reduce) return;
+    const ide = document.querySelector('.ide');
     const lines = [...document.querySelectorAll('#code .l')].filter(l => l.textContent.trim());
+    const park = lines.find(l => /return true/.test(l.textContent));
+    if (!ide || !park) return;
+    if (reduce) { park.classList.add('parked'); return; }
+    ide.classList.add('compiling');
     let i = 0;
-    setInterval(() => {
+    setTimeout(function step() {
       lines.forEach(l => l.classList.remove('run'));
-      lines[i].classList.add('run');
-      i = (i + 1) % lines.length;
-    }, 1100);
+      if (lines[i] === park || i >= lines.length) { park.classList.add('parked'); ide.classList.remove('compiling'); return; }
+      lines[i++].classList.add('run');
+      setTimeout(step, 85);
+    }, 1200);
+  })();
+
+  // Career dates: timeline positions, Today marker and tenure stay current
+  (function () {
+    const now = new Date(), START = 2013;
+    const endY = Math.max(2026, now.getFullYear());
+    const years = endY - START + 1, span = years * 12;
+    const m = (y, mo) => (y - START) * 12 + (mo - 1);
+    const nowM = m(now.getFullYear(), now.getMonth() + 1) + 1;
+    const range = el => {
+      const [fy, fm] = el.dataset.from.split('-').map(Number);
+      const a = m(fy, fm);
+      const b = el.dataset.to === 'now' ? nowM : (([ty, tm]) => m(ty, tm) + 1)(el.dataset.to.split('-').map(Number));
+      return [a, b];
+    };
+    document.querySelectorAll('.seg[data-from]').forEach(el => {
+      const [a, b] = range(el);
+      el.style.left = (a / span * 100) + '%';
+      el.style.width = 'calc(' + ((b - a) / span * 100) + '% - 3px)';
+    });
+    const today = document.getElementById('today');
+    if (today) today.style.left = Math.min(99.6, nowM / span * 100) + '%';
+    const lanes = document.querySelector('.lanes');
+    if (lanes) lanes.style.backgroundSize = 'calc(100% / ' + years + ') 100%';
+    const axis = document.getElementById('axis');
+    if (axis) axis.innerHTML = Array.from({ length: years }, (_, k) => '<span style="left:' + (k / years * 100) + '%">' + (START + k) + '</span>').join('');
+    const bar = document.getElementById('bx-bar');
+    if (bar) bar.innerHTML = [...document.querySelectorAll('.lane .seg[data-target]')].map(el => {
+      const [a, b] = range(el);
+      return '<i' + (el.dataset.to === 'now' ? ' class="now"' : '') + ' style="left:' + (a / span * 100) + '%;width:' + ((b - a) / span * 100) + '%"></i>';
+    }).join('');
+    const dur = document.querySelector('[data-dur="pnc"]');
+    if (dur) {
+      const months = nowM - m(2021, 12);
+      const y = Math.floor(months / 12), mo = months % 12;
+      dur.textContent = y + ' yr' + (y === 1 ? '' : 's') + (mo ? ' ' + mo + ' mo' + (mo === 1 ? '' : 's') : '');
+    }
   })();
 
 
@@ -1271,11 +1605,10 @@
         const on = i === j;
         t.setAttribute('aria-selected', on);
         t.tabIndex = on ? 0 : -1;
-        panels[j].hidden = !on;
+        panels[j].classList.toggle('off', !on);
+        panels[j].inert = !on;
       });
-      segs.forEach(sg => sg.classList.toggle('on', sg.dataset.target === tabs[i].id));
-      const p = panels[i];
-      p.classList.remove('enter'); void p.offsetWidth; p.classList.add('enter');
+      segs.forEach(sg => { const on = sg.dataset.target === tabs[i].id; sg.classList.toggle('on', on); sg.setAttribute('aria-pressed', on); });
       if (opts.focus) tabs[i].focus({ preventScroll: true });
       if (opts.reveal) {
         const list = tabs[i].parentElement;
@@ -1293,6 +1626,9 @@
     });
     segs.forEach(sg => sg.addEventListener('click', () => select(tabs.findIndex(t => t.id === sg.dataset.target), { reveal: true })));
     select(0);
+    const mq = matchMedia('(max-width: 900px)'), tl = document.querySelector('.xp-tabs');
+    const setO = () => tl.setAttribute('aria-orientation', mq.matches ? 'horizontal' : 'vertical');
+    setO(); mq.addEventListener && mq.addEventListener('change', setO);
   })();
 
   // Active nav link
@@ -1301,9 +1637,15 @@
     const links = [...document.querySelectorAll('.nav ul a[href^="#"]:not(.cta)')];
     const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
     const io = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { links.forEach(a => a.classList.remove('on')); map.get(e.target.id)?.classList.add('on'); }
+      if (e.isIntersecting) { links.forEach(a => { a.classList.remove('on'); a.removeAttribute('aria-current'); }); const a = map.get(e.target.id); if (a) { a.classList.add('on'); a.setAttribute('aria-current', 'location'); } }
     }), { rootMargin: '-45% 0px -50% 0px' });
-    map.forEach((_, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+    document.querySelectorAll('header[id], section[id]').forEach(s => io.observe(s));
+  })();
+
+  // Footer year; credential status falls back to Adobe after the expiry date
+  (function () {
+    const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+    if (Date.now() > Date.parse('2028-09-25T23:59:59')) document.querySelectorAll('[data-cert-status]').forEach(e => e.textContent = 'See Adobe for status');
   })();
 
   // Copy email
