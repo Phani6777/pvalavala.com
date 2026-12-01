@@ -842,6 +842,41 @@
   @media (max-width: 560px) { .ai-list { grid-template-columns: 1fr; } }
   .btn.ghost { background: transparent; border: 1px solid rgba(239,234,224,.22); color: var(--ink); }
   .btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
+  /* highlighted, clearly verifiable credential */
+  .cred { position: relative; overflow: hidden; height: 42px; padding: 0 5px 0 12px; background: rgba(242,194,48,.08); border-color: rgba(242,194,48,.75); box-shadow: 0 0 0 4px rgba(242,194,48,.08), 0 10px 30px -12px rgba(242,194,48,.55); }
+  .cred::after { content: ""; position: absolute; top: 0; bottom: 0; left: -40%; width: 30%; background: linear-gradient(100deg, transparent, rgba(255,236,170,.35), transparent); transform: skewX(-18deg); pointer-events: none; opacity: 0; }
+  .cred-v { display: inline-flex; align-items: center; gap: 6px; padding: 9px 12px; background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  .cred-v svg { width: 12px; height: 12px; }
+  .cred:hover { background: rgba(242,194,48,.14); border-color: var(--accent); }
+  .cred:hover .cred-v { background: var(--accent-hover); border-color: var(--accent-hover); }
+  @media (prefers-reduced-motion: no-preference) {
+    .cred::after { animation: cred-sheen 1.6s var(--ease-out) 1.4s 1 both; }
+    @keyframes cred-sheen { 0% { left: -40%; opacity: 0; } 15% { opacity: 1; } 100% { left: 120%; opacity: 0; } }
+  }
+  .t-cert .verify { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border: 1px solid var(--accent); border-radius: var(--r-sm); background: var(--accent); color: var(--accent-ink); font: 600 14px/1 var(--sans); transition: background-color var(--t-fast) ease; }
+  .t-cert .verify svg { width: 14px; height: 14px; }
+  .t-cert:hover .verify { background: var(--accent-hover); border-color: var(--accent-hover); }
+  .cred-line .cl-v { padding: 6px 10px; border: 1px solid rgba(242,194,48,.6); border-radius: 999px; }
+  .cred-line:hover .cl-v { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  /* credential: light running around the border + pulsing glow */
+  @property --cred-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+  .cred::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none;
+    background: conic-gradient(from var(--cred-a), transparent 0 62%, rgba(242,194,48,.35) 74%, #fff3c4 84%, var(--accent) 88%, transparent 97%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+            mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .cred::before { animation: cred-orbit 2.8s linear infinite; }
+    .cred { animation: cred-glow 2.4s ease-in-out infinite; }
+    .cred::after { animation: cred-sheen 1.6s var(--ease-out) 1.4s infinite both; animation-duration: 6s; }
+    @keyframes cred-orbit { to { --cred-a: 360deg; } }
+    @keyframes cred-glow {
+      0%, 100% { box-shadow: 0 0 0 4px rgba(242,194,48,.08), 0 10px 30px -12px rgba(242,194,48,.55); }
+      50% { box-shadow: 0 0 0 6px rgba(242,194,48,.16), 0 0 28px 2px rgba(242,194,48,.45); }
+    }
+    @keyframes cred-sheen { 0% { left: -40%; opacity: 0; } 4% { opacity: 1; } 22% { left: 120%; opacity: 0; } 100% { left: 120%; opacity: 0; } }
+  }
 </style>
 
 </head>
@@ -866,12 +901,12 @@
   <div class="wrap">
     <div class="hero-copy">
       <div class="hero-badges">
-        <span class="status"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
         <a class="cred" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener" aria-label="Adobe Certified Professional, Adobe Experience Manager Developer. Active. Verify on Adobe, opens in a new tab">
           <svg class="mini-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width=".9"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray=".5 1.6"/><path d="M8.2 12.3l2.5 2.5 5.1-5.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>Adobe Certified Professional<span class="sep">·</span>AEM Developer</span>
-          <span class="cred-v">Verify ↗</span>
+          <span class="cred-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Verify credential ↗</span>
         </a>
+        <span class="status"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
       </div>
       <p class="intro">Phanindra Valavala<span>·</span>Senior AEM Developer<span>·</span>New York</p>
       <h1>I build enterprise web platforms on <em>Adobe Experience Manager.</em></h1>
@@ -960,7 +995,7 @@
             <div><dt>Valid through</dt><dd><time datetime="2028-09-25">25 Sep 2028</time></dd></div>
             <div><dt>Issuer</dt><dd>Adobe</dd></div>
           </dl>
-          <span class="verify">Verify on Adobe <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></span>
+          <span class="verify"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Verify on Adobe <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></span>
         </a>
 
         <div class="tile t-now">
@@ -1227,7 +1262,7 @@
             <button type="button" class="copy" id="copy" aria-live="polite">Copy email</button>
           </div>
           <span class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>New York, NY · Open to remote or on-site</span>
-          <a class="cred-line" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10" stroke-width="1.2"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Adobe Certified Professional · AEM Developer<span class="cl-v">Verify ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="cred-line" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10" stroke-width="1.2"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Adobe Certified Professional · AEM Developer<span class="cl-v">Verify credential ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
         </div>
       </div>
     </div>
