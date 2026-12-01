@@ -921,6 +921,30 @@
     .cc-seal { width: 56px; height: 56px; grid-row: auto; }
     .cc-btn { grid-column: 1 / -1; justify-self: stretch; justify-content: center; }
   }
+  /* titles under the name */
+  .hero .intro { display: grid; gap: 10px; }
+  .hero .intro .who { font: 600 13px/1.2 var(--mono); letter-spacing: .24em; color: var(--ink); }
+  .hero .intro .titles { display: flex; flex-wrap: wrap; align-items: center; row-gap: 6px; color: var(--ink-2); }
+  .hero .intro .titles i { font-style: normal; color: var(--accent); margin: 0 .8em; }
+  /* larger credential pill above the code window */
+  .hero-side .cred-lg { justify-self: stretch; justify-content: space-between; height: 58px; padding: 0 7px 0 16px; gap: 12px; font-size: 15px; }
+  .cred-lg .mini-seal { width: 26px; height: 26px; }
+  .cred-lg .cred-t { flex: 1; min-width: 0; }
+  .cred-lg .cred-v { font-size: 12px; padding: 12px 16px; gap: 8px; }
+  .cred-lg .cred-v svg { width: 13px; height: 13px; }
+  @media (min-width: 961px) and (max-width: 1180px) { .cred-lg .cred-t .sep, .cred-lg .cred-t { font-size: 13.5px; } }
+  @media (max-width: 560px) { .hero-side .cred-lg { height: auto; padding: 10px; } .cred-lg .cred-v { width: 100%; justify-content: center; } }
+  .cred-lg { height: 64px; }
+  .cred-lg .cred-t { display: grid; gap: 4px; line-height: 1.15; white-space: nowrap; overflow: hidden; }
+  .cred-lg .cred-t b { font: 600 15.5px/1.15 var(--display); letter-spacing: -.01em; color: var(--ink); overflow: hidden; text-overflow: ellipsis; }
+  .cred-lg .cred-t small { font: 500 10.5px/1.2 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
+  .cred-lg .cred-t small .sep { margin: 0 .6em; }
+  .cred-lg .cred-v { white-space: nowrap; }
+  @media (max-width: 560px) { .cred-lg .cred-t { white-space: normal; } }
+  @media (min-width: 1121px) { .hero .wrap { grid-template-columns: 1.05fr .95fr; } }
+  .cred-lg .cred-v { font-size: 11.5px; letter-spacing: .07em; padding: 12px 13px; gap: 7px; }
+  .cred-lg .cred-t b { font-size: 15px; }
+  .hero-side .cred-lg { padding-left: 14px; gap: 10px; }
 </style>
 
 </head>
@@ -947,7 +971,7 @@
       <div class="hero-badges">
         <span class="status"><span class="dot" aria-hidden="true"></span>Open to new roles</span>
       </div>
-      <p class="intro">Phanindra Valavala<span>·</span>Senior AEM Developer<span>·</span>New York</p>
+      <p class="intro"><b class="who">Phanindra Valavala</b><span class="titles">Senior AEM Developer<i>·</i>AEM Architect<i>·</i>AEM Lead</span></p>
       <h1>I build enterprise web platforms on <em>Adobe Experience Manager.</em></h1>
       <p class="lede">From architecture and custom components to production deployment on AEM as a Cloud Service and AEM 6.1 – 6.5, for organizations in financial services, education, and healthcare.</p>
       <div class="ctas">
@@ -966,14 +990,10 @@
     </div>
 
     <div class="hero-side">
-      <a class="cred-card" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener" aria-label="Adobe Certified Professional, Adobe Experience Manager Developer. Active, valid through September 2028. Verify on Adobe, opens in a new tab">
-        <svg class="cc-seal" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="50" cy="50" r="44.5" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray=".6 2.4" opacity=".7"/><path id="cc-ring" d="M50 14a36 36 0 1 1 0 72a36 36 0 1 1 0-72" fill="none"/><text font-family="IBM Plex Mono,monospace" font-size="6.4" font-weight="500" fill="currentColor"><textPath href="#cc-ring" textLength="224" lengthAdjust="spacing">ADOBE CERTIFIED · AEM DEVELOPER · </textPath></text><circle cx="50" cy="50" r="27" fill="none" stroke="currentColor" stroke-width="1"/><path d="M39 50.5l7.5 7.5L62 42.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="cc-body">
-          <span class="cc-k"><i aria-hidden="true"></i>Verified credential · Active</span>
-          <span class="cc-v">Adobe Certified Professional</span>
-          <span class="cc-s">Adobe Experience Manager Developer · Valid through Sep 2028</span>
-        </span>
-        <span class="cc-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Verify credential ↗</span>
+      <a class="cred cred-lg" href="https://certification.adobe.com/credential/verify/1be5dbd1-ba91-11f1-bdd6-42010a400002" target="_blank" rel="noopener" aria-label="Adobe Certified Professional, Adobe Experience Manager Developer. Active. Verify on Adobe, opens in a new tab">
+        <svg class="mini-seal" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width=".9"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width=".6" stroke-dasharray=".5 1.6"/><path d="M8.2 12.3l2.5 2.5 5.1-5.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="cred-t"><b>Adobe Certified Professional</b><small>AEM Developer<span class="sep">·</span>Active</small></span>
+        <span class="cred-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Verify credential ↗</span>
       </a>
     <figure class="ide" aria-label="Code sample: a Sling Model describing Phanindra">
       <div class="ide-bar">
